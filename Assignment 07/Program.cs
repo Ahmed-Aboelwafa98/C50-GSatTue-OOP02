@@ -27,7 +27,10 @@
 
             #endregion
             #region Question03Part02
-
+            //2. Create Three Shipment Types
+            //StandardShipment
+            //ExpressShipment
+            //InternationalShipment
             #endregion
         }
     }
