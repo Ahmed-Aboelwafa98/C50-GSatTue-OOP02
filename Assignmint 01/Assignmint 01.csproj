@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Assignmint_01</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Assignment 06">
+      <HintPath>..\..\Assignment 06\Assignment 06\obj\Debug\net10.0\ref\Assignment 06.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

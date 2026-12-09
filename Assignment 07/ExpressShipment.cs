@@ -6,14 +6,16 @@ namespace Assignment_07
 {
     internal class ExpressShipment : Shipment
     {
-        public ExpressShipment(string trackingCode, string description, decimal weight, decimal deliveryFee) : base(trackingCode, description, weight, deliveryFee)
+        public ExpressShipment(string trackingCode, string description, decimal weight,
+                               decimal deliveryFee, DeliveryAddress destination, decimal extraFee)
+            : base(trackingCode, description, weight, deliveryFee, destination)
         {
-            ExtreFee = ExtreFee;
+            ExtraFee = _extraFee;
         }
-
-        public decimal ExtreFee
+        private decimal _extraFee;
+        public decimal ExtraFee
         {
-            get { return ExtreFee; }
+            get { return _extraFee; }
             set
             {
                 if (value < 0)
@@ -21,11 +23,12 @@ namespace Assignment_07
                     throw new ArgumentException("Extra fee cannot be negative.");
                 }
                 else
-                    ExtreFee = value;
+                    _extraFee = value;
             }
         }
-        public override decimal EstimatedCost => DeliveryFee + (Weight * 5) + ExtreFee;
+        public override decimal EstimatedCost => DeliveryFee + (Weight * 5) + ExtraFee;
     }
+
 }
 
 

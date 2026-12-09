@@ -22,6 +22,10 @@ namespace Assignment_07
             int BuildingNumber;
         }
 
+        public override string ToString()
+        {
+            return $"City: {City}\n Street: {Street}\n Building Number: {BuildingNumber}";
+        }
         public string GetFullAddress()
         {
             return $"{BuildingNumber} {Street} {City}";

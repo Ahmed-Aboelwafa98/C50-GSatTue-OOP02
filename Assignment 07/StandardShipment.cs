@@ -10,5 +10,6 @@ namespace Assignment_07
             : base(trackingCode, description, weight, deliveryFee, destination)
         {
         }
+        
     }
 }
