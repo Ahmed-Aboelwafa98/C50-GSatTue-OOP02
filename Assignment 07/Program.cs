@@ -11,7 +11,21 @@
             //b) Why are classes more suitable than structs for large applications?
             //ansower :becouse class is a refrance type that it have more propertis suth as inheritance, polymorphism, and encapsulation that make code more easy and mor redable . 
             #endregion
+            #region Question 02
+            //a) Which class is the parent class?
+            //ansower: The parent is shipment class.
 
+            //b) Which class is the child class?
+            //ansower: The child class is ExpressShipment class.
+
+            //c) What members are inherited by ExpressShipment?
+            //ansower:trackingCode.
+
+            //d) Why is inheritance better than duplicating the same code in multiple classes?
+            //ansower: Inheritance macke code more redable and easy to maintain and easy to run and doesn't need to write the same code in multiple classes.
+
+
+            #endregion
         }
     }
 }
